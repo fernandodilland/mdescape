@@ -149,7 +149,7 @@ proptest! {
         }
         if !written.is_empty() && !other.is_empty() {
             let both = format!("{} {}", text(&written), text(&other));
-            same("a {} b", &both, &html(&format!("{written}\u{1}{other}"), true).replace('\u{1}', " "))?;
+            same("a {} b", &both, &format!("{} {}", html(&written, true), html(&other, true)))?;
         }
     }
 
