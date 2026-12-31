@@ -1,0 +1,26 @@
+[package]
+name = "mdescape"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Puts any text in Markdown without changing it: in a paragraph, a table, code, a code block or a link"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/mdescape"
+documentation = "https://docs.rs/mdescape"
+readme = "README.md"
+keywords = ["markdown", "escape", "commonmark", "gfm", "github"]
+categories = ["text-processing", "encoding", "no-std"]
+exclude = [".github/", "docs/"]
+
+[dev-dependencies]
+comrak = { version = "1.5", default-features = false }
+proptest = "1"
+pulldown-cmark = { version = "0.13", default-features = false, features = ["html"] }
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

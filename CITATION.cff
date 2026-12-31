@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: mdescape
+abstract: "Puts any text in Markdown without changing it: in a paragraph, a table, code, a code block or a link"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/mdescape
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
